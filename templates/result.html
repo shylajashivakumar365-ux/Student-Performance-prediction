@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Student Predictor</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/predict">Predict</a>
+            <a href="/about">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Prediction Result</h1>
+        <h2>Your estimated performance is:</h2>
+        <h1>{{ prediction }}</h1>
+        <p>Thank you for using our Student Performance Prediction System!</p>
+        <a href="/predict"><button>Predict Again</button></a>
+        <a href="/">Go to Home</a>
+    </section>
+</body>
+</html>
