@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    color: #1e293b;
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #1d4ed8;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+p {
+    font-size: 17px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+form {
+    background: white;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul {
+    list-style-position: inside;
+    line-height: 2;
+}
+
+.navbar {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 12px;
+}
+
+.hero {
+    background: white;
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 60px 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    color: #475569;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #475569;
+}
+
+.hero ul {
+    text-align: left;
+    line-height: 2;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
