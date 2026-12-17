@@ -1,0 +1,17 @@
+study_hours,attendance,previous_marks,performance
+2,60,45,Low
+3,65,50,Low
+4,70,55,Medium
+5,75,60,Medium
+6,80,65,Medium
+7,85,75,High
+8,90,85,High
+9,95,90,High
+1,50,35,Low
+3,55,40,Low
+5,80,70,Medium
+6,85,78,High
+2,65,48,Low
+7,88,80,High
+4,72,58,Medium
+8,92,88,High
